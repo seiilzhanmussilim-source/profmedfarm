@@ -1,0 +1,5 @@
+# ProfMedFarm V3.0 · домен: заменить https://profmedfarm.pages.dev на итоговый
+User-agent: *
+Allow: /
+
+Sitemap: https://profmedfarm.pages.dev/sitemap.xml

@@ -1,0 +1,15 @@
+{
+  "name": "ProfMedFarm",
+  "short_name": "ProfMedFarm",
+  "description": "Оптовые поставки лекарственных средств и медицинских изделий, Шымкент",
+  "lang": "ru",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "browser",
+  "background_color": "#FFFFFF",
+  "theme_color": "#092576",
+  "icons": [
+    { "src": "assets/img/apple-touch-icon.png", "sizes": "180x180", "type": "image/png" },
+    { "src": "assets/img/icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}
