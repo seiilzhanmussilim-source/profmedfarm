@@ -26,6 +26,14 @@
     all('.reveal', function (el) { io.observe(el); });
   } else all('.reveal', function (el) { el.classList.add('in'); });
 
+  /* Закреплённая кнопка WhatsApp (телефон): показываем, когда первый экран ушёл из вида */
+  var bar = d.querySelector('.wa-bar'), first = d.querySelector('[data-first-screen]') || d.querySelector('main > section');
+  if (bar) {
+    if (first && 'IntersectionObserver' in window) {
+      new IntersectionObserver(function (es) { h.classList.toggle('bar-on', !es[0].isIntersecting); }).observe(first);
+    } else h.classList.add('bar-on');
+  }
+
   /* Аналитика: window.PMF_TRACK(goal) — цели price-download, cta-whatsapp-*, form-submit */
   function track(n) { if (typeof window.PMF_TRACK === 'function') window.PMF_TRACK(n); }
   d.addEventListener('click', function (e) { var t = e.target.closest('[data-track]'); if (t) track(t.getAttribute('data-track')); });
@@ -33,14 +41,14 @@
   /* Прайс: price/price-status.js (backend) */
   var S = window.PMF_PRICE_STATUS || {};
   var T = KK ? {
-    k: 'Прайс-парақ', dl: 'Excel жүктеу', req: 'Сұрау бойынша', ask: 'WhatsApp арқылы сұрау',
-    msg: 'Өзекті прайс-парақты жіберуді сұраймын',
+    k: 'Прайс-парақ', dl: 'Excel жүктеу', req: 'Сұрау бойынша', ask: 'WhatsApp арқылы прайс сұрау',
+    msg: 'Сәлеметсіз бе! ProfMedFarm компаниясының өзекті көтерме прайсын жіберуіңізді сұраймын',
     note: 'Фармацевтикалық және медициналық ұйымдарға арналған. Жария оферта болып табылмайды.',
     date: function (x) { return '<strong>' + x + '</strong> күйіне өзекті'; },
     rows: function (n) { return n.toLocaleString('ru-RU') + ' позиция'; }
   } : {
-    k: 'Прайс-лист', dl: 'Скачать Excel', req: 'По запросу', ask: 'Запросить в WhatsApp',
-    msg: 'Прошу направить актуальный прайс-лист',
+    k: 'Прайс-лист', dl: 'Скачать Excel', req: 'По запросу', ask: 'Запросить прайс в WhatsApp',
+    msg: 'Здравствуйте! Пришлите, пожалуйста, актуальный оптовый прайс ProfMedFarm',
     note: 'Для фармацевтических и медицинских организаций. Не является публичной офертой.',
     date: function (x) { return 'Актуален на <strong>' + x + '</strong>'; },
     rows: function (n) {
@@ -118,8 +126,12 @@
   var REQ = { partner: ['org', 'name', 'phone', 'city', 'org_type', 'consent'], callback: ['name', 'phone', 'consent'] };
   all('form[data-form]', function (f) {
     var D = f.dataset, kind = D.form, E = f.elements, tel = E.phone, btn = f.querySelector('[type="submit"]'), st = f.querySelector('.form-status');
-    /* Сайт без сервера заявок (бесплатный хостинг): вместо формы сразу показываем способы связи */
+    /* Сайт без сервера заявок (бесплатный хостинг): форм нет совсем — раздел [data-form-section] скрываем целиком,
+       иначе скрываем карточку формы (рядом уже есть WhatsApp и телефон). Замена текстом — только если карточки нет. */
     if (!C.leadEndpoint) {
+      var fs = f.closest('[data-form-section]'), fc = f.closest('.form-card');
+      if (fs) { fs.hidden = true; return; }
+      if (fc) { fc.hidden = true; return; }
       var off = mk('div', 'form-off'), rn0 = f.parentNode.querySelector('.req-note');
       if (rn0) rn0.hidden = true;
       rich(off, h.lang === 'kk'

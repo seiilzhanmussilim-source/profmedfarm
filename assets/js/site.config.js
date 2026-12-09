@@ -4,7 +4,7 @@
    leadTransport: "api" — заявки уходят POST JSON на leadEndpoint (контракт — BRIEF_V3.md «API заявок»).
    analytics: null. Цели (атрибут data-track): price-download, cta-*, form-submit-partner, form-submit-callback. */
 window.PMF_CONFIG = {
-  baseUrl: "https://profmedfarm.pages.dev",
+  baseUrl: "https://seiilzhanmussilim-source.github.io/profmedfarm",
   phone: "+77003430002",
   whatsapp: "77003430002",
   email: "pmp.office@mail.ru",

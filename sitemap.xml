@@ -1,32 +1,32 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- ProfMedFarm V3.0 · домен: заменить https://profmedfarm.pages.dev на итоговый -->
+<!-- ProfMedFarm V3.0 · адрес: GitHub Pages; при своём домене заменить -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
-  <url><loc>https://profmedfarm.pages.dev/</loc><lastmod>2026-11-26</lastmod>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://profmedfarm.pages.dev/"/><xhtml:link rel="alternate" hreflang="kk" href="https://profmedfarm.pages.dev/kk/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://profmedfarm.pages.dev/"/></url>
-  <url><loc>https://profmedfarm.pages.dev/kk/</loc><lastmod>2026-11-26</lastmod>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://profmedfarm.pages.dev/"/><xhtml:link rel="alternate" hreflang="kk" href="https://profmedfarm.pages.dev/kk/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://profmedfarm.pages.dev/"/></url>
-  <url><loc>https://profmedfarm.pages.dev/about</loc><lastmod>2026-11-26</lastmod>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://profmedfarm.pages.dev/about"/><xhtml:link rel="alternate" hreflang="kk" href="https://profmedfarm.pages.dev/kk/about"/><xhtml:link rel="alternate" hreflang="x-default" href="https://profmedfarm.pages.dev/about"/></url>
-  <url><loc>https://profmedfarm.pages.dev/kk/about</loc><lastmod>2026-11-26</lastmod>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://profmedfarm.pages.dev/about"/><xhtml:link rel="alternate" hreflang="kk" href="https://profmedfarm.pages.dev/kk/about"/><xhtml:link rel="alternate" hreflang="x-default" href="https://profmedfarm.pages.dev/about"/></url>
-  <url><loc>https://profmedfarm.pages.dev/products</loc><lastmod>2026-11-26</lastmod>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://profmedfarm.pages.dev/products"/><xhtml:link rel="alternate" hreflang="kk" href="https://profmedfarm.pages.dev/kk/products"/><xhtml:link rel="alternate" hreflang="x-default" href="https://profmedfarm.pages.dev/products"/></url>
-  <url><loc>https://profmedfarm.pages.dev/kk/products</loc><lastmod>2026-11-26</lastmod>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://profmedfarm.pages.dev/products"/><xhtml:link rel="alternate" hreflang="kk" href="https://profmedfarm.pages.dev/kk/products"/><xhtml:link rel="alternate" hreflang="x-default" href="https://profmedfarm.pages.dev/products"/></url>
-  <url><loc>https://profmedfarm.pages.dev/partners</loc><lastmod>2026-11-26</lastmod>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://profmedfarm.pages.dev/partners"/><xhtml:link rel="alternate" hreflang="kk" href="https://profmedfarm.pages.dev/kk/partners"/><xhtml:link rel="alternate" hreflang="x-default" href="https://profmedfarm.pages.dev/partners"/></url>
-  <url><loc>https://profmedfarm.pages.dev/kk/partners</loc><lastmod>2026-11-26</lastmod>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://profmedfarm.pages.dev/partners"/><xhtml:link rel="alternate" hreflang="kk" href="https://profmedfarm.pages.dev/kk/partners"/><xhtml:link rel="alternate" hreflang="x-default" href="https://profmedfarm.pages.dev/partners"/></url>
-  <url><loc>https://profmedfarm.pages.dev/quality</loc><lastmod>2026-11-26</lastmod>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://profmedfarm.pages.dev/quality"/><xhtml:link rel="alternate" hreflang="kk" href="https://profmedfarm.pages.dev/kk/quality"/><xhtml:link rel="alternate" hreflang="x-default" href="https://profmedfarm.pages.dev/quality"/></url>
-  <url><loc>https://profmedfarm.pages.dev/kk/quality</loc><lastmod>2026-11-26</lastmod>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://profmedfarm.pages.dev/quality"/><xhtml:link rel="alternate" hreflang="kk" href="https://profmedfarm.pages.dev/kk/quality"/><xhtml:link rel="alternate" hreflang="x-default" href="https://profmedfarm.pages.dev/quality"/></url>
-  <url><loc>https://profmedfarm.pages.dev/contacts</loc><lastmod>2026-11-26</lastmod>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://profmedfarm.pages.dev/contacts"/><xhtml:link rel="alternate" hreflang="kk" href="https://profmedfarm.pages.dev/kk/contacts"/><xhtml:link rel="alternate" hreflang="x-default" href="https://profmedfarm.pages.dev/contacts"/></url>
-  <url><loc>https://profmedfarm.pages.dev/kk/contacts</loc><lastmod>2026-11-26</lastmod>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://profmedfarm.pages.dev/contacts"/><xhtml:link rel="alternate" hreflang="kk" href="https://profmedfarm.pages.dev/kk/contacts"/><xhtml:link rel="alternate" hreflang="x-default" href="https://profmedfarm.pages.dev/contacts"/></url>
-  <url><loc>https://profmedfarm.pages.dev/privacy</loc><lastmod>2026-11-26</lastmod>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://profmedfarm.pages.dev/privacy"/><xhtml:link rel="alternate" hreflang="kk" href="https://profmedfarm.pages.dev/kk/privacy"/><xhtml:link rel="alternate" hreflang="x-default" href="https://profmedfarm.pages.dev/privacy"/></url>
-  <url><loc>https://profmedfarm.pages.dev/kk/privacy</loc><lastmod>2026-11-26</lastmod>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://profmedfarm.pages.dev/privacy"/><xhtml:link rel="alternate" hreflang="kk" href="https://profmedfarm.pages.dev/kk/privacy"/><xhtml:link rel="alternate" hreflang="x-default" href="https://profmedfarm.pages.dev/privacy"/></url>
+  <url><loc>https://seiilzhanmussilim-source.github.io/profmedfarm/</loc><lastmod>2026-11-26</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://seiilzhanmussilim-source.github.io/profmedfarm/"/><xhtml:link rel="alternate" hreflang="kk" href="https://seiilzhanmussilim-source.github.io/profmedfarm/kk/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://seiilzhanmussilim-source.github.io/profmedfarm/"/></url>
+  <url><loc>https://seiilzhanmussilim-source.github.io/profmedfarm/kk/</loc><lastmod>2026-11-26</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://seiilzhanmussilim-source.github.io/profmedfarm/"/><xhtml:link rel="alternate" hreflang="kk" href="https://seiilzhanmussilim-source.github.io/profmedfarm/kk/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://seiilzhanmussilim-source.github.io/profmedfarm/"/></url>
+  <url><loc>https://seiilzhanmussilim-source.github.io/profmedfarm/about</loc><lastmod>2026-11-26</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://seiilzhanmussilim-source.github.io/profmedfarm/about"/><xhtml:link rel="alternate" hreflang="kk" href="https://seiilzhanmussilim-source.github.io/profmedfarm/kk/about"/><xhtml:link rel="alternate" hreflang="x-default" href="https://seiilzhanmussilim-source.github.io/profmedfarm/about"/></url>
+  <url><loc>https://seiilzhanmussilim-source.github.io/profmedfarm/kk/about</loc><lastmod>2026-11-26</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://seiilzhanmussilim-source.github.io/profmedfarm/about"/><xhtml:link rel="alternate" hreflang="kk" href="https://seiilzhanmussilim-source.github.io/profmedfarm/kk/about"/><xhtml:link rel="alternate" hreflang="x-default" href="https://seiilzhanmussilim-source.github.io/profmedfarm/about"/></url>
+  <url><loc>https://seiilzhanmussilim-source.github.io/profmedfarm/products</loc><lastmod>2026-11-26</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://seiilzhanmussilim-source.github.io/profmedfarm/products"/><xhtml:link rel="alternate" hreflang="kk" href="https://seiilzhanmussilim-source.github.io/profmedfarm/kk/products"/><xhtml:link rel="alternate" hreflang="x-default" href="https://seiilzhanmussilim-source.github.io/profmedfarm/products"/></url>
+  <url><loc>https://seiilzhanmussilim-source.github.io/profmedfarm/kk/products</loc><lastmod>2026-11-26</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://seiilzhanmussilim-source.github.io/profmedfarm/products"/><xhtml:link rel="alternate" hreflang="kk" href="https://seiilzhanmussilim-source.github.io/profmedfarm/kk/products"/><xhtml:link rel="alternate" hreflang="x-default" href="https://seiilzhanmussilim-source.github.io/profmedfarm/products"/></url>
+  <url><loc>https://seiilzhanmussilim-source.github.io/profmedfarm/partners</loc><lastmod>2026-11-26</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://seiilzhanmussilim-source.github.io/profmedfarm/partners"/><xhtml:link rel="alternate" hreflang="kk" href="https://seiilzhanmussilim-source.github.io/profmedfarm/kk/partners"/><xhtml:link rel="alternate" hreflang="x-default" href="https://seiilzhanmussilim-source.github.io/profmedfarm/partners"/></url>
+  <url><loc>https://seiilzhanmussilim-source.github.io/profmedfarm/kk/partners</loc><lastmod>2026-11-26</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://seiilzhanmussilim-source.github.io/profmedfarm/partners"/><xhtml:link rel="alternate" hreflang="kk" href="https://seiilzhanmussilim-source.github.io/profmedfarm/kk/partners"/><xhtml:link rel="alternate" hreflang="x-default" href="https://seiilzhanmussilim-source.github.io/profmedfarm/partners"/></url>
+  <url><loc>https://seiilzhanmussilim-source.github.io/profmedfarm/quality</loc><lastmod>2026-11-26</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://seiilzhanmussilim-source.github.io/profmedfarm/quality"/><xhtml:link rel="alternate" hreflang="kk" href="https://seiilzhanmussilim-source.github.io/profmedfarm/kk/quality"/><xhtml:link rel="alternate" hreflang="x-default" href="https://seiilzhanmussilim-source.github.io/profmedfarm/quality"/></url>
+  <url><loc>https://seiilzhanmussilim-source.github.io/profmedfarm/kk/quality</loc><lastmod>2026-11-26</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://seiilzhanmussilim-source.github.io/profmedfarm/quality"/><xhtml:link rel="alternate" hreflang="kk" href="https://seiilzhanmussilim-source.github.io/profmedfarm/kk/quality"/><xhtml:link rel="alternate" hreflang="x-default" href="https://seiilzhanmussilim-source.github.io/profmedfarm/quality"/></url>
+  <url><loc>https://seiilzhanmussilim-source.github.io/profmedfarm/contacts</loc><lastmod>2026-11-26</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://seiilzhanmussilim-source.github.io/profmedfarm/contacts"/><xhtml:link rel="alternate" hreflang="kk" href="https://seiilzhanmussilim-source.github.io/profmedfarm/kk/contacts"/><xhtml:link rel="alternate" hreflang="x-default" href="https://seiilzhanmussilim-source.github.io/profmedfarm/contacts"/></url>
+  <url><loc>https://seiilzhanmussilim-source.github.io/profmedfarm/kk/contacts</loc><lastmod>2026-11-26</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://seiilzhanmussilim-source.github.io/profmedfarm/contacts"/><xhtml:link rel="alternate" hreflang="kk" href="https://seiilzhanmussilim-source.github.io/profmedfarm/kk/contacts"/><xhtml:link rel="alternate" hreflang="x-default" href="https://seiilzhanmussilim-source.github.io/profmedfarm/contacts"/></url>
+  <url><loc>https://seiilzhanmussilim-source.github.io/profmedfarm/privacy</loc><lastmod>2026-11-26</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://seiilzhanmussilim-source.github.io/profmedfarm/privacy"/><xhtml:link rel="alternate" hreflang="kk" href="https://seiilzhanmussilim-source.github.io/profmedfarm/kk/privacy"/><xhtml:link rel="alternate" hreflang="x-default" href="https://seiilzhanmussilim-source.github.io/profmedfarm/privacy"/></url>
+  <url><loc>https://seiilzhanmussilim-source.github.io/profmedfarm/kk/privacy</loc><lastmod>2026-11-26</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://seiilzhanmussilim-source.github.io/profmedfarm/privacy"/><xhtml:link rel="alternate" hreflang="kk" href="https://seiilzhanmussilim-source.github.io/profmedfarm/kk/privacy"/><xhtml:link rel="alternate" hreflang="x-default" href="https://seiilzhanmussilim-source.github.io/profmedfarm/privacy"/></url>
 </urlset>

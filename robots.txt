@@ -1,5 +1,5 @@
-# ProfMedFarm V3.0 · домен: заменить https://profmedfarm.pages.dev на итоговый
+# ProfMedFarm V3.0 · адрес: GitHub Pages; при своём домене заменить
 User-agent: *
 Allow: /
 
-Sitemap: https://profmedfarm.pages.dev/sitemap.xml
+Sitemap: https://seiilzhanmussilim-source.github.io/profmedfarm/sitemap.xml
